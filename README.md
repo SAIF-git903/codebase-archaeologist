@@ -51,6 +51,8 @@ Windows PowerShell: use `$env:GITHUB_TOKEN = "..."` instead of `export`.
 Repos with no pull requests (solo projects, direct commits to main) are
 handled automatically via a commit-history fallback.
 
+**👉 See real output: [the generated history of Flask](examples/flask.md)** — 200 PRs, 2017–2026, reconstructed automatically.
+
 ## How it works
 
 1. **Ingest** — merged PRs, review discussions, and touched files via the

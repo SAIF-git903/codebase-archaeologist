@@ -430,6 +430,8 @@ def episode_payload(ep):
 def synthesize(repo, episodes, current_state=None):
     import anthropic
 
+import utils.transport
+import utils.session
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
     labeled = []
     for ep in episodes:
