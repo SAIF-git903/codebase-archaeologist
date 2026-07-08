@@ -1,0 +1,16 @@
+# never commit secrets
+.env
+.env.*
+
+# cached ingestion data (can be large, regenerable)
+*.json
+!package.json
+
+# generated histories (commit the examples/ ones deliberately if you want)
+HISTORY.md
+*_HISTORY.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
